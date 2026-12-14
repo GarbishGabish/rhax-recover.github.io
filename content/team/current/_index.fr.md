@@ -135,15 +135,13 @@ Links:
 
 #### Mathilde Lemoing
 
-*Poste*
+*Ingénieure de recherche*
 
-Thématiques de recherche
+Modélisation hydraulique-hydrologique physique-ML
 
 Links: 
-<a href="XXX-XXX">
-<img alt="Personal Web Page" src="/images/personalWebPage.svg" width="32" height="32" /></a> - 
-<a href="https://orcid.org/0000-0001-XXXX-XXXX">
-<img alt="ORCID logo" src="https://info.orcid.org/wp-content/uploads/2019/11/orcid_32x32.png" width="32" height="32"/></a>
+<a href="https://www.linkedin.com/in/mathilde-le-moing/">
+<img alt="LinkedIn logo" src="/images/LinkedIn_icon.svg" width="32" height="32"/></a>
 
 #### Ngoc Bao Nguyen
 
