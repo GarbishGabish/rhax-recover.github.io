@@ -29,7 +29,7 @@ Hydrological and hydraulic modeling
 
 Links: 
 <a href="https://orcid.org/0009-0007-5256-0463">
-<img alt="ORCID logo" src="https://info.orcid.org/wp-content/uploads/2019/11/orcid_32x32.png" width="32" height="32"/></a>
+<img alt="ORCID logo" src="https://info.orcid.org/wp-content/uploads/2019/11/orcid_32x32.png" width="32" height="32"/></a> -
 <a href="https://linkedin.com/in/ahmad-sameer-akhtari-7904a413b/">
 <img alt="LinkedIn logo" src="/images/LinkedIn_icon.svg" width="32" height="32"/></a>
 
