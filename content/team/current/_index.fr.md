@@ -23,15 +23,15 @@ Voici la liste des membres actuels de l'équipe :
 
 #### Ahmad Akhtari
 
-*Poste*
+*Ingénieur de recherche*
 
-Thématiques de recherche
+Modélisation hydrologique et hydraulique
 
 Links: 
-<a href="XXX-XXX">
-<img alt="Personal Web Page" src="/images/personalWebPage.svg" width="32" height="32" /></a> - 
-<a href="https://orcid.org/0000-0001-XXXX-XXXX">
+<a href="https://orcid.org/0009-0007-5256-0463">
 <img alt="ORCID logo" src="https://info.orcid.org/wp-content/uploads/2019/11/orcid_32x32.png" width="32" height="32"/></a>
+<a href="https://linkedin.com/in/ahmad-sameer-akhtari-7904a413b/">
+<img alt="LinkedIn logo" src="/images/LinkedIn_icon.svg" width="32" height="32"/></a>
 
 #### Patrick Arnaud
 
@@ -47,15 +47,13 @@ Links:
 
 #### Lucas Cribaillet
 
-*Poste*
+*Ingénieur de Recherche*
 
-Thématiques de recherche
+Évaluation nationale du modèle hydrologique SMASH pour la prévision des crues soudaines, scores de contingence et périodes de retour, outils cartographiques de restitution.
 
 Links: 
-<a href="XXX-XXX">
-<img alt="Personal Web Page" src="/images/personalWebPage.svg" width="32" height="32" /></a> - 
-<a href="https://orcid.org/0000-0001-XXXX-XXXX">
-<img alt="ORCID logo" src="https://info.orcid.org/wp-content/uploads/2019/11/orcid_32x32.png" width="32" height="32"/></a>
+<a href="https://linkedin.com/in/lucas-cribaillet-387149280/">
+<img alt="LinkedIn logo" src="/images/LinkedIn_icon.svg" width="32" height="32"/></a>
 
 #### Thomas De Fournas
 
