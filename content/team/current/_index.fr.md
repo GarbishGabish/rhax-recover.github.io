@@ -27,7 +27,7 @@ Voici la liste des membres actuels de l'équipe :
 
 Modélisation hydrologique et hydraulique
 
-Links: 
+Liens : 
 <a href="https://orcid.org/0009-0007-5256-0463">
 <img alt="ORCID logo" src="https://info.orcid.org/wp-content/uploads/2019/11/orcid_32x32.png" width="32" height="32"/></a> -
 <a href="https://linkedin.com/in/ahmad-sameer-akhtari-7904a413b/">
@@ -39,7 +39,7 @@ Links:
 
 Prédétermination des crues, approches par simulation stochastique.
 
-Links:
+Liens :
 <a href="https://orcid.org/0000-0003-4291-5949">
 <img alt="ORCID logo" src="https://info.orcid.org/wp-content/uploads/2019/11/orcid_32x32.png" width="32" height="32"/></a> - 
 <a href="https://www.sciencedirect.com/author/35955436800/patrick-arnaud">
@@ -51,7 +51,7 @@ Links:
 
 Évaluation nationale du modèle hydrologique SMASH pour la prévision des crues soudaines, scores de contingence et périodes de retour, outils cartographiques de restitution.
 
-Links: 
+Liens : 
 <a href="https://linkedin.com/in/lucas-cribaillet-387149280/">
 <img alt="LinkedIn logo" src="/images/LinkedIn_icon.svg" width="32" height="32"/></a>
 
@@ -61,7 +61,7 @@ Links:
 
 Thématiques de recherche
 
-Links: 
+Liens : 
 <a href="XXX-XXX">
 <img alt="Personal Web Page" src="/images/personalWebPage.svg" width="32" height="32" /></a> - 
 <a href="https://orcid.org/0000-0001-XXXX-XXXX">
@@ -73,7 +73,7 @@ Links:
 
 Thématiques de recherche
 
-Links: 
+Liens : 
 <a href="XXX-XXX">
 <img alt="Personal Web Page" src="/images/personalWebPage.svg" width="32" height="32" /></a> - 
 <a href="https://orcid.org/0000-0001-XXXX-XXXX">
@@ -83,9 +83,7 @@ Links:
 
 *Poste*
 
-Thématiques de recherche
-
-Links: 
+Liens : 
 <a href="XXX-XXX">
 <img alt="Personal Web Page" src="/images/personalWebPage.svg" width="32" height="32" /></a> - 
 <a href="https://orcid.org/0000-0001-XXXX-XXXX">
@@ -93,14 +91,14 @@ Links:
 
 #### Pierre-André Garambois
 
-*Poste*
+*Directeur de recherche*
 
-Thématiques de recherche
+Hydrologie · Hydraulique · Modélisation physique · Assimilation de données · Apprentissage automatique scientifique · Télédétection.
 
-Links: 
-<a href="XXX-XXX">
-<img alt="Personal Web Page" src="/images/personalWebPage.svg" width="32" height="32" /></a> - 
-<a href="https://orcid.org/0000-0001-XXXX-XXXX">
+Liens : 
+<a href="https://scholar.google.com/citations?user=m047M4sAAAAJ&hl=fr">
+<img alt="Google Scholar page" src="/images/Google_Scholar_logo.svg" width="32" height="32" /></a> - 
+<a href="https://orcid.org/0000-0001-8350-6741">
 <img alt="ORCID logo" src="https://info.orcid.org/wp-content/uploads/2019/11/orcid_32x32.png" width="32" height="32"/></a>
 
 #### Ngo Nghi Truyen Huynh
@@ -109,7 +107,7 @@ Links:
 
 Modélisation hydrologique et hydraulique hybride physique–IA, apprentissage des dynamiques multi-échelles et développement de jumeaux numériques.
 
-Links: 
+Liens : 
 <a href="https://scholar.google.com/citations?user=583NePIAAAAJ&hl">
 <img alt="Google Scholar page" src="/images/Google_Scholar_logo.svg" width="32" height="32" /></a> - 
 <a href="https://github.com/nghi-truyen">
@@ -125,7 +123,7 @@ Links:
 
 Thématiques de recherche
 
-Links: 
+Liens : 
 <a href="XXX-XXX">
 <img alt="Personal Web Page" src="/images/personalWebPage.svg" width="32" height="32" /></a> - 
 <a href="https://orcid.org/0000-0001-XXXX-XXXX">
@@ -137,7 +135,7 @@ Links:
 
 Modélisation hydraulique-hydrologique physique-ML
 
-Links: 
+Liens : 
 <a href="https://www.linkedin.com/in/mathilde-le-moing/">
 <img alt="LinkedIn logo" src="/images/LinkedIn_icon.svg" width="32" height="32"/></a>
 
@@ -147,7 +145,7 @@ Links:
 
 Thématiques de recherche
 
-Links: 
+Liens : 
 <a href="XXX-XXX">
 <img alt="Personal Web Page" src="/images/personalWebPage.svg" width="32" height="32" /></a> - 
 <a href="https://orcid.org/0000-0001-XXXX-XXXX">
@@ -160,7 +158,7 @@ Links:
 Incertitudes dans les données et les modèles hydrologiques, 
 description de la variabilité hydro-climatique.
 
-Links: 
+Liens : 
 <a href="benjamin-renard">
 <img alt="Personal Web Page" src="/images/personalWebPage.svg" width="32" height="32" /></a> - 
 <a href="https://orcid.org/0000-0001-8447-5430">
@@ -175,7 +173,7 @@ Links:
 
 Thématiques de recherche
 
-Links: 
+Liens : 
 <a href="XXX-XXX">
 <img alt="Personal Web Page" src="/images/personalWebPage.svg" width="32" height="32" /></a> - 
 <a href="https://orcid.org/0000-0001-XXXX-XXXX">
@@ -188,7 +186,7 @@ Links:
 
 Thématiques de recherche
 
-Links: 
+Liens : 
 <a href="XXX-XXX">
 <img alt="Personal Web Page" src="/images/personalWebPage.svg" width="32" height="32" /></a> - 
 <a href="https://orcid.org/0000-0001-XXXX-XXXX">
@@ -200,7 +198,7 @@ Links:
 
 Thématiques de recherche
 
-Links: 
+Liens : 
 <a href="XXX-XXX">
 <img alt="Personal Web Page" src="/images/personalWebPage.svg" width="32" height="32" /></a> - 
 <a href="https://orcid.org/0000-0001-XXXX-XXXX">

@@ -93,14 +93,14 @@ Links:
 
 #### Pierre-André Garambois
 
-*Poste*
+*Senior Research Scientist*
 
-Thématiques de recherche
+Hydrology · Hydraulics · Physics-based Modelling · Data Assimilation · Scientific Machine Learning · Remote Sensing.
 
 Links: 
-<a href="XXX-XXX">
-<img alt="Personal Web Page" src="/images/personalWebPage.svg" width="32" height="32" /></a> - 
-<a href="https://orcid.org/0000-0001-XXXX-XXXX">
+<a href="https://scholar.google.com/citations?user=m047M4sAAAAJ&hl=fr">
+<img alt="Google Scholar page" src="/images/Google_Scholar_logo.svg" width="32" height="32" /></a> - 
+<a href="https://orcid.org/0000-0001-8350-6741">
 <img alt="ORCID logo" src="https://info.orcid.org/wp-content/uploads/2019/11/orcid_32x32.png" width="32" height="32"/></a>
 
 #### Ngo Nghi Truyen Huynh
