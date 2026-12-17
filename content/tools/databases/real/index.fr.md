@@ -95,7 +95,7 @@ Le Réal Collobrier est un affluent du Réal Martin, situé dans le massif des M
 - Suivi piézométrique sur  1 site
 
 
-## 6 - Valorisation scientifique
+## 5 - Valorisation scientifique
 
 Le BVRE Réal Collobrier constitue un observatoire de référence pour :
 

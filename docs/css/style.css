@@ -227,7 +227,7 @@ ol li {
 }
 
 /* Titres */
-h1, h3, h4 {
+h1, h2, h3, h4 {
   font-weight: bold;
   margin-top: 0em;
   margin-bottom: 0.em; /* réduit l'espace après le titre */
@@ -236,14 +236,13 @@ h1, h3, h4 {
 }
 
 /* Titres */
-h2 {
+/*h2 {
   font-weight: bold;
   margin-top: 0em;
-  margin-bottom: 0.em; /* réduit l'espace après le titre */
+  margin-bottom: 0.em;
   text-align: ;
-  padding: 0rem 1rem;
-
- }
+  padding: 0rem var(--lrpadding);
+ }*/
 
 
 /* Texte normal */
