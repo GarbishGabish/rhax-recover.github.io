@@ -158,6 +158,18 @@
                 href="https://rhax-recover.github.io/en/projects/"
                 />
   </url><url>
+    <loc>https://rhax-recover.github.io/en/tools/databases/real/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="https://rhax-recover.github.io/fr/tools/databases/real/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://rhax-recover.github.io/en/tools/databases/real/"
+                />
+  </url><url>
     <loc>https://rhax-recover.github.io/en/research/</loc>
     <xhtml:link
                 rel="alternate"

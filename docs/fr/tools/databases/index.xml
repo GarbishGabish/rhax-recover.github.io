@@ -8,6 +8,13 @@
     <language>fr</language>
     <atom:link href="https://rhax-recover.github.io/fr/tools/databases/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>BVRE Réal Collobrier</title>
+      <link>https://rhax-recover.github.io/fr/tools/databases/real/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://rhax-recover.github.io/fr/tools/databases/real/</guid>
+      <description>&lt;center&gt;&#xD;&#xA;&lt;img src=&#34;Logo_BVRE.png&#34; width=&#34;50%&#34;&gt;&#xD;&#xA;&lt;h2 id=&#34;observatoire-hydrométéorologique-méditerranéen-en-milieu-forestier&#34;&gt;Observatoire hydrométéorologique méditerranéen en milieu forestier&lt;/h2&gt;&#xA;&lt;/center&gt;&#xD;&#xA;&lt;p&gt;Depuis 1967, et à l&amp;rsquo;initiative du Ministère de l&amp;rsquo;Agriculture et de la Forêt, sur la commune de Collobrières et dans le&#xA;massif des Maures (département du VAR), des petits bassins versants ont été équipés pour améliorer la connaissance des phénomènes&#xA;hydrologiques particuliers en zone méditerranéenne. Implanté en milieu forestier sur socle métamorphique et bénéficiant d&amp;rsquo;une occupation&#xA;des sols relativement stable depuis plusieurs décennies, le BVRE du Réal Collobrier constitue aujourd&amp;rsquo;hui un observatoire de référence&#xA;pour l&amp;rsquo;étude du cycle de l&amp;rsquo;eau, des sécheresses, des crues méditerranéennes et des effets du changement climatique sur les ressources en eau.&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>SHYREG : quantiles de pluies et de débits en tout point du territoire</title>
       <link>https://rhax-recover.github.io/fr/tools/databases/shyreg/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>

@@ -50,6 +50,18 @@
                 href="https://rhax-recover.github.io/fr/team/current/benjamin-renard/"
                 />
   </url><url>
+    <loc>https://rhax-recover.github.io/fr/tools/databases/real/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://rhax-recover.github.io/en/tools/databases/real/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="https://rhax-recover.github.io/fr/tools/databases/real/"
+                />
+  </url><url>
     <loc>https://rhax-recover.github.io/fr/research/variability/</loc>
     <xhtml:link
                 rel="alternate"
