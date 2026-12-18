@@ -21,5 +21,12 @@
       <guid>https://rhax-recover.github.io/en/tools/databases/shyreg/</guid>
       <description>&lt;p&gt;&lt;strong&gt;SHYREG refers both to a method for estimating rainfall and floods with long return periods and to the two databases derived from it: &lt;a href=&#34;https://shyreg.pluie.recover.inrae.fr/&#34;&gt;SHYREG Rainfall&lt;/a&gt;, which provides rainfall quantiles on a regular grid, and &lt;a href=&#34;https://shyreg.recover.inrae.fr/&#34;&gt;SHYREG Discharge&lt;/a&gt;, which provides discharge quantiles at catchment outlets, including ungauged ones.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;The databases give, for example, the 100-year 1-hour rainfall on any square kilometre of mainland France, or the 10-year peak discharge of a small stream with no gauging station. Such values are used in particular for hydraulic structure design, flood hazard mapping and risk studies.&lt;/p&gt;</description>
     </item>
+    <item>
+      <title>TRANSLATION IN PROGRESS... LOIEAU : Système d&#39;information de données hydrologiques modélisées en contexte d&#39;étiage</title>
+      <link>https://rhax-recover.github.io/en/tools/databases/loieau/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://rhax-recover.github.io/en/tools/databases/loieau/</guid>
+      <description>&lt;center&gt;&#xD;&#xA;&lt;img src=&#34;logo_loieau.png&#34; width=&#34;35%&#34;&gt;&#xD;&#xA;&lt;/center&gt;&#xD;&#xA;&lt;p&gt;&lt;strong&gt;LOIEAU&lt;/strong&gt; est une méthode de modélisation hydrologique régionalisée permettant d&amp;rsquo;estimer les débits des cours d&amp;rsquo;eau, notamment sur les bassins versants non jaugés.&lt;/p&gt;&#xA;&lt;p&gt;Elle contribue à améliorer la connaissance de la disponibilité et de la variabilité spatiale et temporelle de la ressource en eau.&#xA;Elle constitue un support pour les études de gestion quantitative et les expertises hydrologiques territoriales, sur les territoires peu ou non instrumentés.&lt;/p&gt;&#xA;&lt;p&gt;La méthode exploite les données hydrométéorologiques journalières et les caractéristiques des bassins versants pour régionaliser les paramètres du modèle hydrologique. Les valeurs obtenues restent des estimations issues d&amp;rsquo;une approche régionale, dont les limites doivent être prises en compte, notamment dans les secteurs présentant des particularités hydrologiques locales.&lt;/p&gt;</description>
+    </item>
   </channel>
 </rss>

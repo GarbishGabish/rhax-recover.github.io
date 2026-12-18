@@ -158,6 +158,18 @@
                 href="https://rhax-recover.github.io/fr/tools/software/hydroportailstats/"
                 />
   </url><url>
+    <loc>https://rhax-recover.github.io/fr/tools/databases/loieau/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://rhax-recover.github.io/en/tools/databases/loieau/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="https://rhax-recover.github.io/fr/tools/databases/loieau/"
+                />
+  </url><url>
     <loc>https://rhax-recover.github.io/fr/tools/models/</loc>
     <xhtml:link
                 rel="alternate"

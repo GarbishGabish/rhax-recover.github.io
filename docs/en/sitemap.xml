@@ -277,5 +277,17 @@
                 hreflang="en"
                 href="https://rhax-recover.github.io/en/tools/"
                 />
+  </url><url>
+    <loc>https://rhax-recover.github.io/en/tools/databases/loieau/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="https://rhax-recover.github.io/fr/tools/databases/loieau/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://rhax-recover.github.io/en/tools/databases/loieau/"
+                />
   </url>
 </urlset>

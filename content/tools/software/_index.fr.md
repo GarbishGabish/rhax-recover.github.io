@@ -10,6 +10,6 @@ L'équipe développe les logiciels suivants :
 * La suite [BaM](bam) pour l'estimation d'un modèle quelconque et des incertitudes associées.
 * [HydroPortailStats](hydroportailstats), le package R utilisé par l'[HydroPortail](https://hydro.eaufrance.fr/) pour effectuer ses calculs statistiques.
 * La suite [STooDs](stoods) pour la construction et l'estimation de modèles probabilistes décrivant des données espace-temps multivariées.
-* Des [packages R](sonification) pour la sonification de données.
+* Des packages R pour [la sonification de données](sonification).
 * etc...
 
